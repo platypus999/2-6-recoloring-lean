@@ -1,0 +1,35 @@
+name = "PlanarRecoloring"
+version = "1.0.0"
+defaultTargets = ["PaperTheorem"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "PaperTheorem"
+srcDir = "Proof"
+globs = [
+  "Atlas",
+  "Decomposition",
+  "Embedding",
+  "Lemma22",
+  "Lifting",
+  "LowDegree",
+  "Moves",
+  "PaperTheorem",
+  "Promotion",
+  "Reconfiguration",
+  "Region",
+  "Theorem3",
+  "Tours",
+  "Triangulated",
+  "FourColor.+",
+  "LeanPool.+",
+  "ambient.+",
+  "atlas.+",
+  "certificates.+",
+  "independent.+",
+  "reducibility.+",
+  "unavoidability.+",
+]
